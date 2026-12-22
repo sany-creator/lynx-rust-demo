@@ -1,0 +1,9 @@
+[package]
+name = "lynx-rust-demo"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+lynx-dioxus = "0.3"
+lynx-host = "0.3"
+lynx-renderer = "0.3"
