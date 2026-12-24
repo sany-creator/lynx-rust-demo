@@ -3,7 +3,13 @@ name = "lynx-rust-demo"
 version = "0.1.0"
 edition = "2024"
 
+[lib]
+crate-type = ["cdylib", "rlib"]
+
 [dependencies]
 lynx-dioxus = "0.3"
-lynx-host = "0.3"
 lynx-renderer = "0.3"
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+lynx-host = "0.3"
+lynx-wasm = "0.3"
