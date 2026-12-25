@@ -7,9 +7,10 @@ edition = "2024"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-lynx-dioxus = "0.3"
-lynx-renderer = "0.3"
+lynx-dioxus = "0.4"
+lynx-renderer = "0.4"
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
-lynx-host = "0.3"
-lynx-wasm = "0.3"
+lynx-host = "0.4"
+lynx-leptos = "0.4"
+lynx-wasm = "0.4"
