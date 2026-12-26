@@ -7,7 +7,7 @@ cargo run --bin dioxus  # Dioxus 声明式：更新 Signal
 cargo run --bin leptos  # Leptos 细粒度响应式：直接更新文本节点
 cargo run --bin raw     # 直接调用 Host + Renderer：更新文本节点
 
-# 同一份 Dioxus 页面编译为 Wasm，由宿主内置 WAMR 动态加载
+# 同一份 Dioxus 页面编译为 Wasm，由宿主内置纯 Rust wasmi 动态加载
 cargo build --lib --target wasm32-unknown-unknown --release
 cargo run --bin wasm
 ```
